@@ -1,0 +1,23 @@
+# 依赖
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# 训练产物
+artifacts/
+checkpoints/
+runs/
+wandb/
+*.onnx
+*.bin
+*.safetensors
+*.gguf
+
+# 数据与本地状态
+data/raw/
+data/cache/
+.local/
